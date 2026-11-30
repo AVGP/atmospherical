@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="space-bg" cx="50%" cy="46%" r="65%">
+      <stop offset="0%" stop-color="#111a3a"/>
+      <stop offset="55%" stop-color="#080d22"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </radialGradient>
+    <radialGradient id="planet-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="planet-core" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#a5f3fc"/>
+      <stop offset="40%" stop-color="#38bdf8"/>
+      <stop offset="80%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </radialGradient>
+    <linearGradient id="ring-outer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="ring-inner" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#space-bg)"/>
+
+  <!-- Background stars -->
+  <g fill="#e2e8f0" opacity="0.75">
+    <circle cx="96" cy="112" r="2.5"/>
+    <circle cx="420" cy="96" r="3"/>
+    <circle cx="436" cy="376" r="2.2"/>
+    <circle cx="84" cy="392" r="2.8"/>
+    <circle cx="156" cy="72" r="1.8"/>
+    <circle cx="364" cy="432" r="2"/>
+  </g>
+
+  <!-- Planet halo -->
+  <circle cx="256" cy="256" r="136" fill="url(#planet-glow)"/>
+
+  <!-- Concentric orbital rings -->
+  <circle cx="256" cy="256" r="196" fill="none" stroke="url(#ring-outer)" stroke-width="5" stroke-dasharray="10 8" opacity="0.72"/>
+  <circle cx="256" cy="256" r="134" fill="none" stroke="url(#ring-inner)" stroke-width="4.5" opacity="0.85"/>
+
+  <!-- Connecting dashed telemetry beams -->
+  <line x1="256" y1="256" x2="390" y2="122" stroke="#38bdf8" stroke-width="3.5" stroke-dasharray="7 7" opacity="0.85"/>
+  <line x1="256" y1="256" x2="124" y2="278" stroke="#c084fc" stroke-width="3" stroke-dasharray="6 7" opacity="0.75"/>
+  <line x1="256" y1="256" x2="316" y2="442" stroke="#34d399" stroke-width="3" stroke-dasharray="6 7" opacity="0.75"/>
+
+  <!-- Center planet -->
+  <circle cx="256" cy="256" r="64" fill="url(#planet-core)" stroke="#bae6fd" stroke-width="3"/>
+  <ellipse cx="238" cy="236" rx="22" ry="12" transform="rotate(-28 238 236)" fill="#ffffff" opacity="0.32"/>
+
+  <!-- Orbiting satellites -->
+  <g>
+    <circle cx="390" cy="122" r="24" fill="#0c1530" stroke="#22d3ee" stroke-width="4.5"/>
+    <circle cx="390" cy="122" r="9" fill="#67e8f9"/>
+  </g>
+  <g>
+    <circle cx="124" cy="278" r="20" fill="#160f30" stroke="#c084fc" stroke-width="4"/>
+    <circle cx="124" cy="278" r="7.5" fill="#e879f9"/>
+  </g>
+  <g>
+    <circle cx="316" cy="442" r="18" fill="#091f24" stroke="#34d399" stroke-width="4"/>
+    <circle cx="316" cy="442" r="6.5" fill="#6ee7b7"/>
+  </g>
+</svg>

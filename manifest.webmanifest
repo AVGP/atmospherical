@@ -1,0 +1,40 @@
+{
+  "name": "Atmospheric.al — AT Protocol Orbital Visualizer",
+  "short_name": "Atmospheric.al",
+  "description": "Visualize an AT Protocol (atproto) account's connected apps as weightless satellites orbiting a central profile planet, with offline replay.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#050814",
+  "theme_color": "#050814",
+  "orientation": "any",
+  "categories": ["social", "utilities", "developer"],
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
