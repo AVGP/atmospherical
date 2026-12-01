@@ -17,8 +17,8 @@ import {
   normalizeIdentifier,
   resolveAccount,
   sortSatellitesByRecency,
-} from './atproto-client.js?v=9';
-import { OrbitalEngine } from './orbital-engine.js?v=9';
+} from './atproto-client.js?v=10';
+import { OrbitalEngine } from './orbital-engine.js?v=10';
 import {
   compressAvatarForOffline,
   deleteVisualization,
@@ -27,7 +27,7 @@ import {
   listVisualizations,
   saveVisualization,
   yieldToMain,
-} from './storage.js?v=9';
+} from './storage.js?v=10';
 import {
   hidePopoverCompat,
   initOverlayFallbacks,
@@ -36,7 +36,7 @@ import {
   renderSatelliteManifestTable,
   renderSatellitePanel,
   setPanelVisible,
-} from './ui-panel.js?v=9';
+} from './ui-panel.js?v=10';
 
 const DEFAULT_HANDLE = 'splitti.online';
 

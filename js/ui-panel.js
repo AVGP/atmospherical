@@ -11,7 +11,7 @@
  * - Supports CSS `@starting-style` + `transition-behavior: allow-discrete` with JS fallback.
  */
 
-import { formatActivityAge, sanitizeExternalUrl } from './atproto-client.js?v=9';
+import { formatActivityAge, sanitizeExternalUrl } from './atproto-client.js?v=10';
 
 const supportsDiscreteTransitions =
   typeof window !== 'undefined' &&

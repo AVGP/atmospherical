@@ -9,7 +9,7 @@
  * - Remote CORS avatar images: StaleWhileRevalidate (bounded cache, no blind opaque caching)
  */
 
-const CACHE_VERSION = 'v9';
+const CACHE_VERSION = 'v11';
 const SHELL_CACHE = `atmospherical-shell-${CACHE_VERSION}`;
 const DATA_CACHE = `atmospherical-xrpc-${CACHE_VERSION}`;
 const AVATAR_CACHE = `atmospherical-avatars-${CACHE_VERSION}`;
@@ -24,12 +24,12 @@ const APP_SHELL_ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './css/components.css?v=9',
-  './js/main.js?v=9',
-  './js/atproto-client.js?v=9',
-  './js/orbital-engine.js?v=9',
-  './js/storage.js?v=9',
-  './js/ui-panel.js?v=9',
+  './css/components.css?v=11',
+  './js/main.js?v=10',
+  './js/atproto-client.js?v=10',
+  './js/orbital-engine.js?v=10',
+  './js/storage.js?v=10',
+  './js/ui-panel.js?v=10',
   './icons/icon.svg',
   './icons/icon-192.png',
 ];

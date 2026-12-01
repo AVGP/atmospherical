@@ -92,10 +92,10 @@
     position: fixed;
     inset-block-start: calc(var(--header-offset, 5.25rem) + 0.75rem);
     inset-inline-end: 1rem;
-    inset-block-end: 1rem;
+    inset-block-end: 5rem;
     z-index: 25;
     inline-size: min(23.5rem, calc(100dvw - 2rem));
-    max-block-size: calc(100dvh - var(--header-offset, 5.25rem) - 1.75rem);
+    max-block-size: calc(100dvh - var(--header-offset, 5.25rem) - 5.75rem);
     display: flex;
     flex-direction: column;
     contain: layout style paint;
@@ -862,6 +862,46 @@
     color: #e0f2fe;
   }
 
+  /* Footer Ko-Fi Support Button */
+  .app-footer {
+    contain: layout style paint;
+  }
+
+  .footer-kofi-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    box-sizing: border-box;
+    min-block-size: 2.75rem;
+    padding-block: 0.5rem;
+    padding-inline: 1rem;
+    border-radius: 999px;
+    border: 1px solid rgba(251, 191, 36, 0.55);
+    background: linear-gradient(
+      135deg var(--in-oklab),
+      #fbbf24,
+      #fb7185
+    );
+    color: #030712;
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow:
+      0 10px 26px rgba(2, 6, 23, 0.65),
+      0 0 22px rgba(251, 113, 133, 0.28);
+    transition: filter 0.16s ease, transform 0.16s ease;
+  }
+
+  .footer-kofi-btn:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+  }
+
+  .kofi-icon {
+    flex-shrink: 0;
+  }
+
   /* Responsive Mobile Bottom Sheet Layout for Control Panel */
   @media (max-width: 720px) {
     .control-panel {
@@ -891,7 +931,13 @@
       justify-content: space-between;
     }
 
-    .orbital-main:has(.control-panel:not([hidden])) .viewport-controls {
+    .app-footer {
+      inset-block-end: 4.35rem;
+      inset-inline-end: 0.75rem;
+    }
+
+    .orbital-main:has(.control-panel:not([hidden])) .viewport-controls,
+    body:has(.control-panel:not([hidden])) .app-footer {
       opacity: 0;
       pointer-events: none;
     }
@@ -900,7 +946,8 @@
   /* Coarse pointer (touch) tap target boost */
   @media (pointer: coarse) {
     .hud-btn,
-    .panel-close-btn {
+    .panel-close-btn,
+    .footer-kofi-btn {
       min-block-size: 3rem;
       min-inline-size: 3rem;
     }
@@ -970,9 +1017,12 @@
       color: ButtonText;
     }
 
-    .primary-link-btn {
+    .primary-link-btn,
+    .footer-kofi-btn {
       color: LinkText;
       border-color: LinkText;
+      background: ButtonFace;
+      box-shadow: none;
     }
   }
 }
